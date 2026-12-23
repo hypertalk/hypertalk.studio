@@ -1,0 +1,10 @@
+# vue/ is a dormant 2019 scaffold. Keep Dependabot from opening npm PRs for it.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: "/vue/hypertalk.studio"
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 0
+    ignore:
+      - dependency-name: "*"
